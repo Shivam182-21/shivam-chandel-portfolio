@@ -1,0 +1,88 @@
+{
+  "name": "Shivam Chandel",
+  "title": "B.Tech CSE-AIML Student \u2022 Developer",
+  "email": "chandels0708@gmail.com",
+  "phone": "+91 8219603748",
+  "github": "https://github.com/Shivam182-21",
+  "linkedin": "https://www.linkedin.com/in/shivam-chandel-702b97392/",
+  "education": [
+    {
+      "period": "AUG 2023 \u2014 PRESENT",
+      "degree": "B.Tech",
+      "stream": "Computer Science & Engineering \u2014 AIML",
+      "institution": "Lovely Professional University, Phagwara",
+      "result": "CGPA: 8.42"
+    },
+    {
+      "period": "MAR 2020 \u2014 MAR 2022",
+      "degree": "Senior Secondary (Class XII)",
+      "stream": "Minerva Senior Secondary School, Ghumarwin",
+      "result": "86.6%"
+    }
+  ],
+  "skills": [
+    [
+      "C++",
+      "Programming, OOP, DSA and logical problem solving."
+    ],
+    [
+      "Python",
+      "Programming fundamentals, AI/ML learning and problem solving."
+    ],
+    [
+      "HTML / CSS",
+      "Responsive and structured web interfaces."
+    ],
+    [
+      "JavaScript",
+      "Interactive and dynamic web development."
+    ],
+    [
+      "SQL / MySQL",
+      "Database fundamentals, queries and data management."
+    ],
+    [
+      "Git / GitHub",
+      "Version control and project collaboration."
+    ]
+  ],
+  "projects": [
+    {
+      "name": "IoT-Based Car Parking System",
+      "description": "Built an IoT-based smart parking solution to detect parking-slot availability and provide real-time parking information using sensors and connected devices.",
+      "tags": [
+        "IoT",
+        "Sensors",
+        "C++",
+        "Embedded Systems"
+      ],
+      "icon": "\ud83d\ude97"
+    },
+    {
+      "name": "Battery Health Monitoring System",
+      "description": "Built a battery-health monitoring application to display important battery-status information through a user-friendly interface, using C++ and system information.",
+      "tags": [
+        "C++",
+        "Hardware Monitoring",
+        "UI"
+      ],
+      "icon": "\ud83d\udd0b"
+    }
+  ],
+  "training": "C++ Programming Training \u2014 studied functions, arrays, pointers, classes, objects, constructors, static members, OOP and structured programming practice.",
+  "certificates": [
+    {
+      "name": "Introduction to Modern Database Systems",
+      "issuer": "Saylor Academy",
+      "details": "CS403 \u2022 29 Hours \u2022 Grade 90.00% \u2022 February 6, 2026",
+      "image": "assets/certificate-database.png"
+    },
+    {
+      "name": "Indian Laws: Know Your Rights",
+      "issuer": "Learn Foundation Online",
+      "details": "5+ hour online course \u2022 Certificate of Completion",
+      "image": "assets/certificate-laws.png"
+    }
+  ],
+  "goal": "Build impactful solutions, keep learning, strengthen programming and AI/ML skills, gain genuine industry exposure, and contribute to meaningful software projects."
+}
